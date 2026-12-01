@@ -1,6 +1,6 @@
 # Django Mini-Project
 ## Star Power Activate!
-## CYB-2004 Spring 2026
+## CYB-2004 Fall 2026
 
 ---
 
